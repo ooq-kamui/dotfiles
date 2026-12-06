@@ -2,23 +2,6 @@
 # dotfiles
 
 
-## keychron
-
-mac
-- win save
-
-
-## karabiner
-
-dir, ln off
-- try
-
-
-## hammer-spoon
-
-etc
-
-
 ## fish
 
 mac ll
@@ -30,6 +13,8 @@ clp, by history with fzf
 
 
 ## nvim
+
+n-T : ins time
 
 n U : nop
 
@@ -61,27 +46,25 @@ view my file
   - doc-tech, write
 
 
-## git
-
-commit auto, daily
-- mac
-  - with ??
-    - fish
-    - hammer-spoon
-
-
 ## zenn
 
-article
-- tst page
+tst page
+- write
+- up
 
+key map
 - mac
   - key-map
 
-- keychron-k7
-  - layout: orz-kai
+- keychron
+  - layout
   - write
   - up
+
+
+## yt
+
+plyr neo
 
 
 ## math
@@ -94,17 +77,17 @@ own cmd, cre
 mgr to skr
 
 
+## hammer-spoon
+
+etc util
+- ??
+
+
 ## zsh
 
 wez-color-scheme-lua-clp ?
 
 path, fpath, tidy
-
-
-## web
-
-web-room
-- search
 
 
 ## jq
