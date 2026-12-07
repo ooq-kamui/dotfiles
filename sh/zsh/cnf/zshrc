@@ -22,7 +22,7 @@ PROMPT='${vcs_info_msg_0_}%F{2}_%f '
 # 
 
 # PATH=$PATH:~/wrk/pri/dotfiles/sh/bash/cmd
-PATH=$PATH:~/wrk/pri/dotfiles/sh/bash/fish-fnc
+PATH=$PATH:~/wrk/pri/repo/dotfiles/sh/bash/fish-fnc
 
 
 # fzf
@@ -57,8 +57,8 @@ eval "$(zoxide init zsh)"
 
 
 # fnc
-fpath=(~/wrk/pri/dotfiles/sh/zsh/fnc $fpath)
-autoload -Uz ~/wrk/pri/dotfiles/sh/zsh/fnc/*(N.:t)
+fpath=(~/wrk/pri/repo/dotfiles/sh/zsh/fnc $fpath)
+autoload -Uz ~/wrk/pri/repo/dotfiles/sh/zsh/fnc/*(N.:t)
 
 
 # 
